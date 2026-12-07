@@ -2,10 +2,10 @@
 # yarn lockfile v1
 
 
-"@commitlint/types@^21.2.3":
-  version "21.2.3"
-  resolved "https://registry.yarnpkg.com/@commitlint/types/-/types-21.2.3.tgz#004da63f916654309485f5c1ec4dcba8bd2ebe78"
-  integrity sha512-sGEA473TlCvhCGNoTBY9OXZVWdscIXdGt0dm8EpB+2MRfmt8LNh/X56P/T3nCtEB+eH5qGEa3odphSAoUxSfSQ==
+"@commitlint/types@^21.3.0":
+  version "21.3.0"
+  resolved "https://registry.yarnpkg.com/@commitlint/types/-/types-21.3.0.tgz#185c02af740aa228e9091ff83b4f5100a1d7b42a"
+  integrity sha512-3tg5Ea8vNvA1a1oBoyTcRXNJwVWZec9LBxud8XYmljNeYtya2ZToaGUyFlAfctiHIHDmf1Ijq5F8zXmnEY9r2w==
   dependencies:
     conventional-commits-parser "^7.0.0"
     picocolors "^1.1.1"
