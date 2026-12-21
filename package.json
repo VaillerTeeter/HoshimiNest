@@ -21,13 +21,13 @@
     "bangumi-api-client": "^2026.11.21",
     "classnames": "^2.5.1",
     "react": "^19.3.1",
-    "react-dom": "^19.2.8"
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@commitlint/types": "^21.3.0",
     "@tauri-apps/cli": "^2",
     "@types/react": "^19.3.3",
-    "@types/react-dom": "^19.2.4",
+    "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.1.1",
     "typescript": "~6.0.3",
     "vite": "^8.4.1"
